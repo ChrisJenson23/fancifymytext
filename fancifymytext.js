@@ -27,7 +27,6 @@ function mooify() {
 	var sentences = text.split(".");
 
 	// Every piece except the last one was followed by a period.
-	// (The last piece is whatever comes after the final period, if anything.)
 	for (var i = 0; i < sentences.length - 1; i++) {
 		if (sentences[i].trim() !== "") {
 			sentences[i] = sentences[i].trimEnd() + "-Moo";
